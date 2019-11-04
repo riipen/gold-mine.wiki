@@ -4,18 +4,22 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Steven Wing           |2558 |
 
 ## Luna
 
 |Name                  |Score|
 |----------------------|-----|
+|Steven Wing           |64   |
 
 ## Mars
 
 |Name                  |Score|
 |----------------------|-----|
+|Steven Wing           |578  |
 
 ## Jupiter
 
 |Name                  |Score|
 |----------------------|-----|
+|Steven Wing           |1916 |
