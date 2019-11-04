@@ -5,17 +5,20 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Name                  |Score|
 |----------------------|-----|
 |Steven Wing           |2558 |
+|Htut Aung             |866  | 
 
 ## Luna
 
 |Name                  |Score|
 |----------------------|-----|
+|Htut Aung             |67   |
 |Steven Wing           |64   |
 
 ## Mars
 
 |Name                  |Score|
 |----------------------|-----|
+|Htut Aung             |624  |
 |Steven Wing           |578  |
 
 ## Jupiter
@@ -23,3 +26,4 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Name                  |Score|
 |----------------------|-----|
 |Steven Wing           |1916 |
+|Htut Aung             |175  |
