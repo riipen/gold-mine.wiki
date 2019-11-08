@@ -5,7 +5,6 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Name                  |Score|
 |----------------------|-----|
 |Eric Auvaart          |7866 |
-|N'Chaka Benjamin      |4938 |
 |Norre Daroy           |3695 |
 |Steven Wing           |2558 |
 |Htut Aung             |866  | 
@@ -18,7 +17,6 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Htut Aung             |67   |
 |Steven Wing           |64   |
 |Norre Daroy           |61   |
-|N'Chaka Benjamin      |35   |
 
 ## Mars
 
@@ -28,14 +26,12 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Norre Daroy           |658  |
 |Htut Aung             |624  |
 |Steven Wing           |578  |
-|N'Chaka Benjamin      |470 |
 
 ## Jupiter
 
 |Name                  |Score|
 |----------------------|-----|
 |Eric Auvaart          |7072 |
-|N'Chaka Benjamin      |4433 |
 |Norre Daroy           |2976 |
 |Steven Wing           |1916 |
 |Htut Aung             |175  |
