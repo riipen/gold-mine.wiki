@@ -4,6 +4,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Eric Auvaart          |7866 |
 |Norre Daroy           |3695 |
 |Steven Wing           |2558 |
 |Htut Aung             |866  | 
@@ -12,6 +13,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Eric Auvaart          |71   |
 |Htut Aung             |67   |
 |Steven Wing           |64   |
 |Norre Daroy           |61   |
@@ -20,6 +22,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Eric Auvaart          |723  |
 |Norre Daroy           |658  |
 |Htut Aung             |624  |
 |Steven Wing           |578  |
@@ -28,6 +31,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Eric Auvaart          |7072 |
 |2976                  |2976 |
 |Steven Wing           |1916 |
 |Htut Aung             |175  |
