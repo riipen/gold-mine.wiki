@@ -32,6 +32,6 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Name                  |Score|
 |----------------------|-----|
 |Eric Auvaart          |7072 |
-|2976                  |2976 |
+|Norre Daroy           |2976 |
 |Steven Wing           |1916 |
 |Htut Aung             |175  |
