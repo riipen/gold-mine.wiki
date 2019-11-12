@@ -5,6 +5,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Name                  |Score|
 |----------------------|-----|
 |Eric Auvaart          |7866 |
+|Rasulzade Rasul       |7505 |
 |Norre Daroy           |3695 |
 |Kiersten More         |3210 |
 |Steven Wing           |2558 |
@@ -15,6 +16,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Name                  |Score|
 |----------------------|-----|
 |Eric Auvaart          |71   |
+|Rasulzade Rasul       |70   |
 |Htut Aung             |67   |
 |Kiersten More         |64   |
 |Steven Wing           |64   |
@@ -26,6 +28,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |----------------------|-----|
 |Eric Auvaart          |723  |
 |Norre Daroy           |658  |
+|Rasulzade Rasul       |645  |
 |Htut Aung             |624  |
 |Kiersten More         |622  |
 |Steven Wing           |578  |
@@ -35,6 +38,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Name                  |Score|
 |----------------------|-----|
 |Eric Auvaart          |7072 |
+|Rasulzade Rasul       |6790 |
 |Norre Daroy           |2976 |
 |Kiersten More         |2434 |
 |Steven Wing           |1916 |
