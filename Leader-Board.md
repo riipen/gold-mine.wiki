@@ -9,6 +9,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Norre Daroy           |3695 |
 |Kiersten More         |3210 |
 |Steven Wing           |2558 |
+|Jackie Ellenberger    |2434 |
 |Htut Aung             |866  | 
 
 ## Luna
@@ -17,6 +18,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |----------------------|-----|
 |Eric Auvaart          |71   |
 |Rasulzade Rasul       |70   |
+|Jackie Ellenberger    |67   |
 |Htut Aung             |67   |
 |Kiersten More         |64   |
 |Steven Wing           |64   |
@@ -30,6 +32,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Norre Daroy           |658  |
 |Rasulzade Rasul       |645  |
 |Htut Aung             |624  |
+|Jackie Ellenberger    |622  |
 |Kiersten More         |622  |
 |Steven Wing           |578  |
 
@@ -39,6 +42,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |----------------------|-----|
 |Eric Auvaart          |7072 |
 |Rasulzade Rasul       |6790 |
+|Jackie Ellenberger    |3123 |
 |Norre Daroy           |2976 |
 |Kiersten More         |2434 |
 |Steven Wing           |1916 |
