@@ -4,6 +4,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Ryan Criddle          |7866 |
 |Eric Auvaart          |7866 |
 |Rasulzade Rasul       |7505 |
 |Norre Daroy           |3695 |
@@ -16,6 +17,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Ryan Criddle          |71   |
 |Eric Auvaart          |71   |
 |Rasulzade Rasul       |70   |
 |Jackie Ellenberger    |67   |
@@ -28,6 +30,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Ryan Criddle          |723  |
 |Eric Auvaart          |723  |
 |Norre Daroy           |658  |
 |Rasulzade Rasul       |645  |
@@ -40,6 +43,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Ryan Criddle          |7072 |
 |Eric Auvaart          |7072 |
 |Rasulzade Rasul       |6790 |
 |Jackie Ellenberger    |3123 |
