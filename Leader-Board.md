@@ -7,6 +7,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Ryan Criddle          |7866 |
 |Eric Auvaart          |7866 |
 |Rasulzade Rasul       |7505 |
+|Daelyn Jones          |4377 |
 |Taeil Kwak            |4353 |
 |Norre Daroy           |3695 |
 |Kiersten More         |3210 |
@@ -20,6 +21,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |----------------------|-----|
 |Ryan Criddle          |71   |
 |Eric Auvaart          |71   |
+|Daelyn Jones          |70   |
 |Taeil Kwak            |70   |
 |Rasulzade Rasul       |70   |
 |Jackie Ellenberger    |67   |
@@ -34,6 +36,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |----------------------|-----|
 |Ryan Criddle          |723  |
 |Eric Auvaart          |723  |
+|Daelyn Jones          |658  |
 |Norre Daroy           |658  |
 |Rasulzade Rasul       |645  |
 |Taeil Kwak            |634  |
@@ -49,6 +52,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Ryan Criddle          |7072 |
 |Eric Auvaart          |7072 |
 |Rasulzade Rasul       |6790 |
+|Daelyn Jones          |3649 |
 |Taeil Kwak            |3649 |
 |Jackie Ellenberger    |3123 |
 |Norre Daroy           |2976 |
