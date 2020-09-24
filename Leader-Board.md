@@ -4,6 +4,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Tam Tran              |7866 |
 |Ryan Criddle          |7866 |
 |Eric Auvaart          |7866 |
 |Rasulzade Rasul       |7505 |
@@ -19,6 +20,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Tam Tran              |71   |
 |Ryan Criddle          |71   |
 |Eric Auvaart          |71   |
 |Daelyn Jones          |70   |
@@ -34,6 +36,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Tam Tran              |723  |
 |Ryan Criddle          |723  |
 |Eric Auvaart          |723  |
 |Daelyn Jones          |658  |
@@ -49,6 +52,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Tam Tran              |7072 |
 |Ryan Criddle          |7072 |
 |Eric Auvaart          |7072 |
 |Rasulzade Rasul       |6790 |
