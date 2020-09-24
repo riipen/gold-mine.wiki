@@ -8,13 +8,12 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Ryan Criddle          |7866 |
 |Eric Auvaart          |7866 |
 |Rasulzade Rasul       |7505 |
+|Haopeng Jiang         |4554 |
 |Daelyn Jones          |4377 |
 |Taeil Kwak            |4353 |
 |Norre Daroy           |3695 |
 |Kiersten More         |3210 |
-|Steven Wing           |2558 |
-|Jackie Ellenberger    |2434 |
-|Htut Aung             |866  | 
+|Steven Wing           |2558 | 
 
 ## Luna
 
@@ -30,7 +29,6 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Htut Aung             |67   |
 |Kiersten More         |64   |
 |Steven Wing           |64   |
-|Norre Daroy           |61   |
 
 ## Mars
 
@@ -39,14 +37,13 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Tam Tran              |723  |
 |Ryan Criddle          |723  |
 |Eric Auvaart          |723  |
+|Haopeng Jiang         |663  |
 |Daelyn Jones          |658  |
 |Norre Daroy           |658  |
 |Rasulzade Rasul       |645  |
 |Taeil Kwak            |634  |
 |Htut Aung             |624  |
 |Jackie Ellenberger    |622  |
-|Kiersten More         |622  |
-|Steven Wing           |578  |
 
 ## Jupiter
 
@@ -56,10 +53,9 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Ryan Criddle          |7072 |
 |Eric Auvaart          |7072 |
 |Rasulzade Rasul       |6790 |
+|Haopeng Jiang         |3829 |
 |Daelyn Jones          |3649 |
 |Taeil Kwak            |3649 |
 |Jackie Ellenberger    |3123 |
 |Norre Daroy           |2976 |
 |Kiersten More         |2434 |
-|Steven Wing           |1916 |
-|Htut Aung             |175  |
