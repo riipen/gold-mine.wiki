@@ -7,13 +7,13 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Tam Tran              |7866 |
 |Ryan Criddle          |7866 |
 |Eric Auvaart          |7866 |
+|Naiji Zhang           |7860 |
 |Jimmy Peng            |7762 | 
 |Rasulzade Rasul       |7505 |
 |Haopeng Jiang         |4554 |
 |Daelyn Jones          |4377 |
 |Taeil Kwak            |4353 |
 |Norre Daroy           |3695 |
-|Kiersten More         |3210 |
 
 ## Luna
 
@@ -26,9 +26,9 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Daelyn Jones          |70   |
 |Taeil Kwak            |70   |
 |Rasulzade Rasul       |70   |
+|Naiji Zhang           |67   |
 |Jackie Ellenberger    |67   |
 |Htut Aung             |67   |
-|Kiersten More         |64   |
 
 ## Mars
 
@@ -37,18 +37,19 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Tam Tran              |723  |
 |Ryan Criddle          |723  |
 |Eric Auvaart          |723  |
+|Naiji Zhang           |721  |
 |Jimmy Peng            |721  |
 |Haopeng Jiang         |663  |
 |Daelyn Jones          |658  |
 |Norre Daroy           |658  |
 |Rasulzade Rasul       |645  |
 |Taeil Kwak            |634  |
-|Htut Aung             |624  |
 
 ## Jupiter
 
 |Name                  |Score|
 |----------------------|-----|
+|Naiji Zhang           |7072 |
 |Tam Tran              |7072 |
 |Ryan Criddle          |7072 |
 |Eric Auvaart          |7072 |
@@ -58,4 +59,3 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Daelyn Jones          |3649 |
 |Taeil Kwak            |3649 |
 |Jackie Ellenberger    |3123 |
-|Norre Daroy           |2976 |
