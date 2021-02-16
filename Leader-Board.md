@@ -11,9 +11,9 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Jimmy Peng            |7762 | 
 |Keifer Edelmayer      |7738 |
 |Rasulzade Rasul       |7505 |
+|Eric Rojo             |7209 |
 |Haopeng Jiang         |4554 |
 |Daelyn Jones          |4377 |
-|Taeil Kwak            |4353 |
 
 ## Luna
 
@@ -56,6 +56,6 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Jimmy Peng            |6971 |
 |Keifer Edelmayer      |6960 |
 |Rasulzade Rasul       |6790 |
+|Eric Rojo             |6576 |
 |Haopeng Jiang         |3829 |
 |Daelyn Jones          |3649 |
-|Taeil Kwak            |3649 |
