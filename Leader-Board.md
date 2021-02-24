@@ -4,6 +4,7 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
+|Joel Hobson           |7866 |
 |Tam Tran              |7866 |
 |Ryan Criddle          |7866 |
 |Eric Auvaart          |7866 |
@@ -13,12 +14,12 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Rasulzade Rasul       |7505 |
 |Eric Rojo             |7209 |
 |Haopeng Jiang         |4554 |
-|Daelyn Jones          |4377 |
 
 ## Luna
 
 |Name                  |Score|
 |----------------------|-----|
+|Joel Hobson           |71   |
 |Keifer Edelmayer      |71   |
 |Tam Tran              |71   |
 |Ryan Criddle          |71   |
@@ -28,12 +29,12 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Taeil Kwak            |70   |
 |Rasulzade Rasul       |70   |
 |Naiji Zhang           |67   |
-|Jackie Ellenberger    |67   |
 
 ## Mars
 
 |Name                  |Score|
 |----------------------|-----|
+|Joel Hobson           |723  |
 |Tam Tran              |723  |
 |Ryan Criddle          |723  |
 |Eric Auvaart          |723  |
@@ -43,12 +44,12 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Haopeng Jiang         |663  |
 |Daelyn Jones          |658  |
 |Norre Daroy           |658  |
-|Rasulzade Rasul       |645  |
 
 ## Jupiter
 
 |Name                  |Score|
 |----------------------|-----|
+|Joel Hobson           |7072 |
 |Naiji Zhang           |7072 |
 |Tam Tran              |7072 |
 |Ryan Criddle          |7072 |
@@ -58,4 +59,3 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Rasulzade Rasul       |6790 |
 |Eric Rojo             |6576 |
 |Haopeng Jiang         |3829 |
-|Daelyn Jones          |3649 |
