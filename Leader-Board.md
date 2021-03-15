@@ -42,8 +42,8 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 |Naiji Zhang           |721  |
 |Jimmy Peng            |721  |
 |Keifer Edelmayer      |707  |
+|Angelica Acosta       |663  |
 |Haopeng Jiang         |663  |
-|Daelyn Jones          |658  |
 
 ## Jupiter
 
