@@ -19,16 +19,16 @@ Welcome to the Riipen "Gold Mine" leader board. We display the top 10 runs of to
 
 |Name                  |Score|
 |----------------------|-----|
-|Robert Hsieh          |71 |
+|Robert Hsieh          |71   |
 |Joel Hobson           |71   |
 |Keifer Edelmayer      |71   |
 |Tam Tran              |71   |
 |Ryan Criddle          |71   |
 |Eric Auvaart          |71   |
+|Tais Reis             |70   |
 |Jimmy Peng            |70   |
 |Daelyn Jones          |70   |
 |Taeil Kwak            |70   |
-|Rasulzade Rasul       |70   |
 
 ## Mars
 
